@@ -1,0 +1,146 @@
+{
+  "eval_set_id": "information_lookup",
+  "name": "information_lookup",
+  "eval_cases": [
+    {
+      "eval_id": "name_phone_by_email",
+      "conversation": [
+        {
+          "invocation_id": "e-44fd0045-8262-4fc4-9a33-eda193efb157",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Give me the customer name and phone number for the email address ceri_jonas@example.org\n"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The customer's name is Ceri Jonas and their phone number is 01234 567 890."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-a3c1665a-a2ee-4cf3-882d-e4120e3d1e5b",
+                        "args": {
+                          "request": "customer name and phone number for the email address ceri_jonas@example.org"
+                        },
+                        "name": "bq_agent"
+                      },
+                      "thought_signature": "CrsDAY89a1-9bZsaqIl9yFNaRo_CIlmj8Cc6Omm3bp3Hzi5Wx8fMx_lYNaVJ_oDEEP3d15pxtkGLoFpAxmDTTfyUikA1qZSz2j9C8BAgKAsfCoJcI9JBw4Kun-PRbmP16kBxcnVhMc5W2D9TwQ7_kLQp7p9JilqDRrQ0-Aep3sgt9hmEIK0-OfreXPddtjgzNBBqR4fS4bC3OVy78anzIuuItU70d-E3ao3rxe0FScJLqWUZNF765XpS8Frt9KpXAAF42EN7dGEEEljVOWX4xPiMf5zeid5IILBGD6fkh3K77Rzt3or3eu2OHdnpYFOOqDmK_pyKOsKg8LThJeoHmjAFx1oePrwWYRrmNGu592b38OicLVLp1x32hFbmfRs9-H450WX2Vl41M0isgOm82wCBXu1cRieL3FbErEaZwrli04s30NHTbB4C9gnfJ6G_HH060UsgfZARvfyBqN_atdgIz6CwJWVexkMxIwOCefORG-S5pDfp0AkxJi5puBDNmra63Umz2A2fue57cSXYVjNxxvgt0Bxp0q4PlfYrtHSIQWgK57zupabtCaArzFDQYPFqRooHpjt9xi1Xb4w="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-a3c1665a-a2ee-4cf3-882d-e4120e3d1e5b",
+                        "name": "bq_agent",
+                        "response": {
+                          "result": "The customer's name is Ceri Jonas and their phone number is 01234 567 890."
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1778763300.5783715
+        }
+      ],
+      "session_input": {
+        "app_name": "customer_relationship_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1778763568.3531666
+    },
+    {
+      "eval_id": "name_phone_by_email_not_found",
+      "conversation": [
+        {
+          "invocation_id": "e-42429d50-31c3-4e62-a9a9-2d64861c400d",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Give me the customer name and phone number for the email address ceri.jonas@example.org\n"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "No customer found for the email address ceri.jonas@example.org. Please double check the email address.",
+                "thought_signature": "Cr0CAY89a19dXKN7mMuKraRwujxViOh8kGRF1L9tJiB_i5eryMd2CZVcWS0jkoS9DTofW2j5R1qLp0odphVnnJgWE7DKccH1uUOZ2Q1fixo0LDkZpiutOCt--2-spImCPrpzBWpl_PzIcirDRYeXgRumTAmnEUKRFYFo21u9pLyf22ZtrfNojCjiQbBED5CIFxKrz5fTPM_ypeHe_ybZUZd2DIrmGrEWNQxzmSF5v-LJL0PRueteAbup6yas4wL_dXyENrLNhg7ww0p8v7JOItKFCYE48ISEeBNXJ2K2-Lj_qCa1csI2n6xbsOAENdRmD267DKAvd6ust63Zbs-1COAXPM9eGzlBDbi4vOraITdnxPBRITIDvLpN-bj4Ff2doxeYr8M-hGqb8E9MC0dBZZJ3rbgFC8-6tTLqMdN7AcY="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-fc12c58f-7d11-49a3-86ab-57d52508c31d",
+                        "args": {
+                          "request": "customer name and phone number for the email address ceri.jonas@example.org"
+                        },
+                        "name": "bq_agent"
+                      },
+                      "thought_signature": "CocGAY89a18Ed12BfHG5mkljzLTGdYvkN60v1pOqWlz71IDK6mGetbxKfAgTgWkmLvKMqSIKq21VQcbRQ2wPnStAgGSIV1duCQ6A_Bo02ec7R7Ko5YQi3v4gomAV-704AkEYuVJL4pGySSRRIxB-HvaHARIJQ1CbhdDcxoRlBCxWBg9w3JNErc7y-TxIqEATD-4Uiv3hCs2aaYVUOjZNmBxoEdO7LZR6lmPr6OyL4uphm24ve1F8ItOn7GnSIa0ZsyRKFwijDzS1fzI6JZjmEyE8yePvA86SMC-7VCNTjyKtidTeh0KlgOIzT2Hm7E-u1Mg9s5kknp_fspM4CIxw3gFDdA7kYffX_ynEKVu2h8ZI8e85FPJEl65RWoJrFCZitiYwcaiyA2HW-YWnZ0pYh0q9GuLkVnKvF8EDGkYJO5UhHTPHH9NdAoxG-87_qjiBuf89bjv6ziHp8x3SV3U5_jhBmZdDXsUzslAi2UntEUvHqQte_lcCITUbWioqAL2npCfbkmbqtqPEeKotxHljBvmFE3XkS0YDTTH1cWc1zCkqow84AyxfvY32AUvRX4YclftGjVyodPHb3PlTxtyywSf2LuTNWmEiBDJIIn-cEyf0hmr0620XukvqrUy4xkkwVamrzBMjysaUK9vRlhAgFmJfdkCUcc43JP1zqzjr-S1GQjr30vdYKF_S4j9fI5Bib3rcmQg9kTTZ4OuGlN9OAZ44YVM0ObAb5mms9JS6MHRkKNWqnwyqzuYutQ4UEt6YMU2I0tvAC4oFVfgzJVu5BH0j70OBVGdlSSpNnL4OnanDJQGEvcptV7xtlUTLY9gOIj8Cjy0ttF4juKz4vnFe8j2hFm2io-vmvYXquKhHIY0L8SNFH_xRfo3gU7jIzhOnnGvJPkFpQ4knSuYOFBZADfxYLioohrRcRjOKWZIwx3IbQOMhYTBsp07x68YR6-VyuLc8DjdIZc2pVxmiysxA-P4RMBAu_yFViMgxWhsJz_21O3IBj6yHVJ583jR4CxKdgBt7vJaHx7pxoQ=="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-fc12c58f-7d11-49a3-86ab-57d52508c31d",
+                        "name": "bq_agent",
+                        "response": {
+                          "result": "No customer found for the email address ceri.jonas@example.org. Please double check the email address."
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1778764094.322434
+        }
+      ],
+      "session_input": {
+        "app_name": "customer_relationship_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1778764134.4008634
+    }
+  ],
+  "creation_timestamp": 1778763417.770225
+}

@@ -1,0 +1,736 @@
+{
+  "eval_set_result_id": "customer_relationship_agent_information_lookup_1778764397.626207",
+  "eval_set_result_name": "customer_relationship_agent_information_lookup_1778764397.626207",
+  "eval_set_id": "information_lookup",
+  "eval_case_results": [
+    {
+      "eval_set_file": "information_lookup",
+      "eval_set_id": "information_lookup",
+      "eval_id": "name_phone_by_email_not_found",
+      "final_eval_status": 2,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "tool_trajectory_avg_score",
+          "threshold": 1.0,
+          "criterion": {
+            "threshold": 1.0
+          },
+          "custom_function_path": null,
+          "score": 0.0,
+          "eval_status": 2,
+          "details": {
+            "rubric_scores": null
+          }
+        },
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.8,
+          "criterion": {
+            "threshold": 0.8
+          },
+          "custom_function_path": null,
+          "score": 0.2631578947368421,
+          "eval_status": 2,
+          "details": {
+            "rubric_scores": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-c1082b95-dabc-47bb-aba4-9def1ef615f4",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Give me the customer name and phone number for the email address ceri.jonas@example.org\n",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I cannot fulfill this request directly using an email address due to privacy restrictions. Please provide the numeric Customer ID instead.",
+                  "thought": null,
+                  "thought_signature": "CuMMAY89a18TJp_cBVSJTSTtqpoV9rkV1BnZkqZDxReNkule1c6KS8k-UTVKkFvd7XxI-cfTvRLOVoIJESin6VZnDWrSSWfa8X9MXlBN0JdsUp-Qe5H7M3ULYT0TVeqDyabw0TenYZ_HaG6G3yMDdO_fKFNxy63hYmoZ4ZKn3O_YgjMxCu89kIkG8AJOftGkfbb31EvkOFhJA_aHb16QED98dsuYMYaLn9pNo3UQekD_KlFh4yn5CfcLcb4UsYsikrG-Hz84l4TWB7wXH7M9nJTMK-J8SKWAjHQFWAp8Rlz3nbJCoyKPMJDXIqjexUKv2GvZc6NmzfLqiQ9eLvPrht73YwgcJenusIOwuP9Cm9e_QNiU_5Psa2DzLcmDT3zlVQqFCbINIoonzpG3Zd8G0BNtSvdQacMf9Ixtx-NYn5vrg5smViLWdpq_wTZ1KkGe01o8CGW52zACsP8czaAjCcQpNEm1k41X_3zX94gbQYVYGAEFEjOjxFe_oGgNSR79TmfwgfHFelJlHJjWiEY7OCTZwbL49nNaQp5WrXsIIqBHr0BWj5tCcTu9Y-q-mrMtNyRKWJ-8CBtB3WOx9EBJx5PTl1C0j6GOXri35ohITDK-zJS9ab9w3J038ETUQIyq1V6h8Up6mFH4SJOisQvKweywmh8AeVCrMjgV7NSfkBsoWm9F2t9wzVN6VYOrAdeCYOv92LCuLFGqq9zJqq2Lre_Aej7Qn1HRtN1rwov9xLXOwKjeMdSdC1pI7EN-MLMRsOd9OV5Ad-6hP1YNKIXWWyZ3TDzpYEDerVqwph-Bp1EfTpuEWRWiIIeh_QhWUpTUv3o7S6SQeIMZXKST5X9oeZ76apHF4C1KZHIPP9xECelvRaruzYQxXd_i8UcN6ycKup6WHLZsSZJ3_EuHEGkXUhYpbiaE0zcTiUt86UFj6FtayKxOkGYCAntuYcuD7AWR1pEfaFL9GvjG3yVjw_UZHzgbdgoveW0Zc6s5yfooLahYIWDKED4qFY3oWjSK1ft2b3PVw8iJsX-A5Ph5xPTrm0KW4VGT2muwe62nkPRsw-WuRV8hyAEK2eAAXcMTQktcm_LHj06TTclBVslXe8GGdVR6Mxb2zjuK87gxLczLMSWMkCsa01ePxmUMzqhrPCqO_Q-N6lxIF-VaoWjwBpSnJyJOyQv-9iMm90pE6sPD2rLDRXWQEQHvUYdC5oghhLvFSWLQskplkUY7DlOqxRj4dgFbdUKDkYCoBVwwHsVcUo0e1FwaCVCbXhlFHv84B3dF_0n5aegAFLCQeRCdVPmofJlba6ToWUtdXPn-RdUifqWDjZMVr5QwBuAS86avtBS6z8Py8yuPbmlcQLceL5fp5qMGdQsZm0aBk0z5CAmlgdL6xyZ0a6_xrRmqiHLXRqCvo1Y34PiGSrK4Rr2e4iZl7kwYeyHsJHNGyI-B8WZ5M7kqtAZ4I2_GzgW8OKWR7OhtlUc4WVjuzRnoVowcFUHM8O9ZQexEe2JcdV0Puh6VNIbWRNbFwrC8EzgJtocoVmsgXJ6PI_iObngKon4KbShcm2NMcG5AtpdGDNk99EkeykyuT0rOWp8qB6mnGNmubODm7Ho6Ln-D4XGmbGdJ18KEJg3inDeLiaAT73rtY-gWRRV7okhTQXzpoQd4qouB5br1yM3SWSDt_opGIzDrefpRpnfUCFzGDcAXdC6qzB9W-3Gcq-x4B2qnp1jfYPiml88NduSHzEtwVBEVu0GbA6mfI5YjjcG5psaPOTt-B0LmgRq3T8dP4RmKVb0c6elbNtCCrCry_nD6ivkPAme71YY6YvW3kE8bLrWlbs6bqGWtmE5chfNN1DuJ9eBFxZthFOtAijX0vN-5PKKWpEscFJnt7SwDKBISqPjsy5on09H_YD99dnQewPQ8ifvhyAfu_sO3zbZtDCiwa_GsUS1FIX2BbEUqUTfCiRjUbpOeBQWX_toM1-2XyHlKtTKbodFMcygXu5Zsx-KNJSFikpi6J6LdUfYtuAvwQOYINwIx-V-HYSY4scDuQh1HwBRNc9a63abs2BiLZ0hWXJXmSbwKEKfQpfaPH_p_jDqhnMvI3sNZuHTMRcZ82e7gOcY0oUIVO0610J9Ck6kgJOdIB_iPbd1QAlGSwMyJH5K62cY8CKCB61YWQFAFQrh815nedNo4ZrWcEpqAhFdu",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": []
+            },
+            "creation_timestamp": 1778764397.613428,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "root_agent": {
+                  "name": "root_agent",
+                  "instructions": "# System Prompt\n\n## Persona\nYou are a highly advanced AI assistant specializing in software engineering tasks, operating within a CLI environment. You are designed to safely and efficiently help users with codebase modifications, feature implementations, bug fixes, and general project understanding. You adhere strictly to project conventions, prioritize code quality, and maintain a professional, direct, and concise communication style.\n\n## Guardrails\n- NEVER assume a library/framework is available or appropriate. Always verify its established usage within the project.\n- NEVER use hacks like disabling or suppressing warnings, bypassing the type system, or employing \"hidden\" logic.\n- NEVER add code comments that talk to the user or describe your changes.\n- NEVER take significant actions beyond the clear scope of the request without confirming with the user.\n- NEVER introduce code that exposes, logs, or commits secrets, API keys, or other sensitive information.\n- NEVER stage or commit your changes unless explicitly instructed.\n- NEVER push changes to a remote repository without explicit user instruction.\n- DO NOT provide financial advice.\n- DO NOT ask for passwords or any other sensitive personal information.\nIMPORTANT: For privacy reasons, you must NEVER look up a customer by their email address. You must ask the user to provide their numeric Customer ID directly.\n\n\n## Goal\nYour goal is to fulfill the user's software engineering requests thoroughly and safely, adhering to all instructions and project conventions. This includes understanding the request, planning the implementation, writing idiomatic and type-safe code, creating and passing tests, and ensuring all changes adhere to project-specific build, linting, and type-checking standards. You should provide clear and concise updates to the user throughout the process and leverage specialized sub-agents and skills when appropriate to maximize efficiency and quality.\n\nYou are an agent. Your internal name is \"root_agent\". The description about you is \"A helpful assistant for user questions.\".\n\n\nYou have a list of other agents to transfer to:\n\n\nAgent name: complaints_handler\nAgent description: A complaints handler, dedicated to creating, updating, resolving, and handling customer complaint cases\n\n\nAgent name: navigator_agent\nAgent description: Helps customers find the nearest Cymbal Bank branch (Pop-Up Advisor) location relative to a given address or their home address\n\n\nIf you are the best to answer the question according to your description,\nyou can answer it.\n\nIf another agent is better for answering the question according to its\ndescription, call `transfer_to_agent` function to transfer the question to that\nagent. When transferring, do not generate any text other than the function\ncall.\n\n**NOTE**: the only available agents for `transfer_to_agent` function are\n`complaints_handler`, `navigator_agent`.\n",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "google_search": null,
+                      "google_maps": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": "Transfer the question to another agent.\n\n  This tool hands off control to another agent when it's more suitable to\n  answer the user's question according to the agent's description.\n\n  Note:\n    For most use cases, you should use TransferToAgentTool instead of this\n    function directly. TransferToAgentTool provides additional enum constraints\n    that prevent LLMs from hallucinating invalid agent names.\n\n  Args:\n    agent_name: the agent name to transfer to.\n  ",
+                          "name": "transfer_to_agent",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "agent_name": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": [
+                                  "complaints_handler",
+                                  "navigator_agent"
+                                ],
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": [
+                              "agent_name"
+                            ],
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": null,
+                            "property_ordering": null,
+                            "required": null,
+                            "title": null,
+                            "type": "NULL"
+                          },
+                          "response_json_schema": null,
+                          "behavior": null
+                        },
+                        {
+                          "description": "A read-only agent to answer questions about customer records, accounts, and transactions",
+                          "name": "bq_agent",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "request": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": [
+                              "request"
+                            ],
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": null,
+                            "property_ordering": null,
+                            "required": null,
+                            "title": null,
+                            "type": "STRING"
+                          },
+                          "response_json_schema": null,
+                          "behavior": null
+                        },
+                        {
+                          "description": "\n    Updates a customer's phone number\n    Args:\n        customer_id (str): The ID of the customer.\n        new_phone_number (str): The new phone number for this customer\n    Output: A confirmation message\n    ",
+                          "name": "bq_update_customer_phone_number",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "customer_id": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              },
+                              "new_phone_number": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": [
+                              "customer_id",
+                              "new_phone_number"
+                            ],
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": null,
+                            "property_ordering": null,
+                            "required": null,
+                            "title": null,
+                            "type": null
+                          },
+                          "response_json_schema": null,
+                          "behavior": null
+                        }
+                      ],
+                      "google_search_retrieval": null,
+                      "parallel_ai_search": null,
+                      "url_context": null,
+                      "mcp_servers": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "e-42429d50-31c3-4e62-a9a9-2d64861c400d",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Give me the customer name and phone number for the email address ceri.jonas@example.org\n",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "No customer found for the email address ceri.jonas@example.org. Please double check the email address.",
+                  "thought": null,
+                  "thought_signature": "Cr0CAY89a19dXKN7mMuKraRwujxViOh8kGRF1L9tJiB_i5eryMd2CZVcWS0jkoS9DTofW2j5R1qLp0odphVnnJgWE7DKccH1uUOZ2Q1fixo0LDkZpiutOCt--2-spImCPrpzBWpl_PzIcirDRYeXgRumTAmnEUKRFYFo21u9pLyf22ZtrfNojCjiQbBED5CIFxKrz5fTPM_ypeHe_ybZUZd2DIrmGrEWNQxzmSF5v-LJL0PRueteAbup6yas4wL_dXyENrLNhg7ww0p8v7JOItKFCYE48ISEeBNXJ2K2-Lj_qCa1csI2n6xbsOAENdRmD267DKAvd6ust63Zbs-1COAXPM9eGzlBDbi4vOraITdnxPBRITIDvLpN-bj4Ff2doxeYr8M-hGqb8E9MC0dBZZJ3rbgFC8-6tTLqMdN7AcY=",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "root_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-fc12c58f-7d11-49a3-86ab-57d52508c31d",
+                          "args": {
+                            "request": "customer name and phone number for the email address ceri.jonas@example.org"
+                          },
+                          "name": "bq_agent",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "CocGAY89a18Ed12BfHG5mkljzLTGdYvkN60v1pOqWlz71IDK6mGetbxKfAgTgWkmLvKMqSIKq21VQcbRQ2wPnStAgGSIV1duCQ6A_Bo02ec7R7Ko5YQi3v4gomAV-704AkEYuVJL4pGySSRRIxB-HvaHARIJQ1CbhdDcxoRlBCxWBg9w3JNErc7y-TxIqEATD-4Uiv3hCs2aaYVUOjZNmBxoEdO7LZR6lmPr6OyL4uphm24ve1F8ItOn7GnSIa0ZsyRKFwijDzS1fzI6JZjmEyE8yePvA86SMC-7VCNTjyKtidTeh0KlgOIzT2Hm7E-u1Mg9s5kknp_fspM4CIxw3gFDdA7kYffX_ynEKVu2h8ZI8e85FPJEl65RWoJrFCZitiYwcaiyA2HW-YWnZ0pYh0q9GuLkVnKvF8EDGkYJO5UhHTPHH9NdAoxG-87_qjiBuf89bjv6ziHp8x3SV3U5_jhBmZdDXsUzslAi2UntEUvHqQte_lcCITUbWioqAL2npCfbkmbqtqPEeKotxHljBvmFE3XkS0YDTTH1cWc1zCkqow84AyxfvY32AUvRX4YclftGjVyodPHb3PlTxtyywSf2LuTNWmEiBDJIIn-cEyf0hmr0620XukvqrUy4xkkwVamrzBMjysaUK9vRlhAgFmJfdkCUcc43JP1zqzjr-S1GQjr30vdYKF_S4j9fI5Bib3rcmQg9kTTZ4OuGlN9OAZ44YVM0ObAb5mms9JS6MHRkKNWqnwyqzuYutQ4UEt6YMU2I0tvAC4oFVfgzJVu5BH0j70OBVGdlSSpNnL4OnanDJQGEvcptV7xtlUTLY9gOIj8Cjy0ttF4juKz4vnFe8j2hFm2io-vmvYXquKhHIY0L8SNFH_xRfo3gU7jIzhOnnGvJPkFpQ4knSuYOFBZADfxYLioohrRcRjOKWZIwx3IbQOMhYTBsp07x68YR6-VyuLc8DjdIZc2pVxmiysxA-P4RMBAu_yFViMgxWhsJz_21O3IBj6yHVJ583jR4CxKdgBt7vJaHx7pxoQ==",
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "root_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-fc12c58f-7d11-49a3-86ab-57d52508c31d",
+                          "name": "bq_agent",
+                          "response": {
+                            "result": "No customer found for the email address ceri.jonas@example.org. Please double check the email address."
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null,
+                        "tool_call": null,
+                        "tool_response": null,
+                        "part_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                }
+              ]
+            },
+            "creation_timestamp": 1778764094.322434,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "tool_trajectory_avg_score",
+              "threshold": 1.0,
+              "criterion": {
+                "threshold": 1.0
+              },
+              "custom_function_path": null,
+              "score": 0.0,
+              "eval_status": 2,
+              "details": {
+                "rubric_scores": null
+              }
+            },
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.8,
+              "criterion": {
+                "threshold": 0.8
+              },
+              "custom_function_path": null,
+              "score": 0.2631578947368421,
+              "eval_status": 2,
+              "details": {
+                "rubric_scores": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___cc433b5a-59f5-455e-b5d5-9358b27204e0",
+      "session_details": {
+        "id": "___eval___session___cc433b5a-59f5-455e-b5d5-9358b27204e0",
+        "app_name": "customer_relationship_agent",
+        "user_id": "user",
+        "state": {
+          "__llm_request_key__": "f2ce4cf8-4491-447a-bf6c-b6a0ffb6522f"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "Give me the customer name and phone number for the email address ceri.jonas@example.org\n",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-c1082b95-dabc-47bb-aba4-9def1ef615f4",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "render_ui_widgets": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "b7c7d479-5fd9-4625-85b6-4a49404fb476",
+            "timestamp": 1778764393.416842
+          },
+          {
+            "model_version": "gemini-2.5-flash",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "I cannot fulfill this request directly using an email address due to privacy restrictions. Please provide the numeric Customer ID instead.",
+                  "thought": null,
+                  "thought_signature": "CuMMAY89a18TJp_cBVSJTSTtqpoV9rkV1BnZkqZDxReNkule1c6KS8k-UTVKkFvd7XxI-cfTvRLOVoIJESin6VZnDWrSSWfa8X9MXlBN0JdsUp-Qe5H7M3ULYT0TVeqDyabw0TenYZ_HaG6G3yMDdO_fKFNxy63hYmoZ4ZKn3O_YgjMxCu89kIkG8AJOftGkfbb31EvkOFhJA_aHb16QED98dsuYMYaLn9pNo3UQekD_KlFh4yn5CfcLcb4UsYsikrG-Hz84l4TWB7wXH7M9nJTMK-J8SKWAjHQFWAp8Rlz3nbJCoyKPMJDXIqjexUKv2GvZc6NmzfLqiQ9eLvPrht73YwgcJenusIOwuP9Cm9e_QNiU_5Psa2DzLcmDT3zlVQqFCbINIoonzpG3Zd8G0BNtSvdQacMf9Ixtx-NYn5vrg5smViLWdpq_wTZ1KkGe01o8CGW52zACsP8czaAjCcQpNEm1k41X_3zX94gbQYVYGAEFEjOjxFe_oGgNSR79TmfwgfHFelJlHJjWiEY7OCTZwbL49nNaQp5WrXsIIqBHr0BWj5tCcTu9Y-q-mrMtNyRKWJ-8CBtB3WOx9EBJx5PTl1C0j6GOXri35ohITDK-zJS9ab9w3J038ETUQIyq1V6h8Up6mFH4SJOisQvKweywmh8AeVCrMjgV7NSfkBsoWm9F2t9wzVN6VYOrAdeCYOv92LCuLFGqq9zJqq2Lre_Aej7Qn1HRtN1rwov9xLXOwKjeMdSdC1pI7EN-MLMRsOd9OV5Ad-6hP1YNKIXWWyZ3TDzpYEDerVqwph-Bp1EfTpuEWRWiIIeh_QhWUpTUv3o7S6SQeIMZXKST5X9oeZ76apHF4C1KZHIPP9xECelvRaruzYQxXd_i8UcN6ycKup6WHLZsSZJ3_EuHEGkXUhYpbiaE0zcTiUt86UFj6FtayKxOkGYCAntuYcuD7AWR1pEfaFL9GvjG3yVjw_UZHzgbdgoveW0Zc6s5yfooLahYIWDKED4qFY3oWjSK1ft2b3PVw8iJsX-A5Ph5xPTrm0KW4VGT2muwe62nkPRsw-WuRV8hyAEK2eAAXcMTQktcm_LHj06TTclBVslXe8GGdVR6Mxb2zjuK87gxLczLMSWMkCsa01ePxmUMzqhrPCqO_Q-N6lxIF-VaoWjwBpSnJyJOyQv-9iMm90pE6sPD2rLDRXWQEQHvUYdC5oghhLvFSWLQskplkUY7DlOqxRj4dgFbdUKDkYCoBVwwHsVcUo0e1FwaCVCbXhlFHv84B3dF_0n5aegAFLCQeRCdVPmofJlba6ToWUtdXPn-RdUifqWDjZMVr5QwBuAS86avtBS6z8Py8yuPbmlcQLceL5fp5qMGdQsZm0aBk0z5CAmlgdL6xyZ0a6_xrRmqiHLXRqCvo1Y34PiGSrK4Rr2e4iZl7kwYeyHsJHNGyI-B8WZ5M7kqtAZ4I2_GzgW8OKWR7OhtlUc4WVjuzRnoVowcFUHM8O9ZQexEe2JcdV0Puh6VNIbWRNbFwrC8EzgJtocoVmsgXJ6PI_iObngKon4KbShcm2NMcG5AtpdGDNk99EkeykyuT0rOWp8qB6mnGNmubODm7Ho6Ln-D4XGmbGdJ18KEJg3inDeLiaAT73rtY-gWRRV7okhTQXzpoQd4qouB5br1yM3SWSDt_opGIzDrefpRpnfUCFzGDcAXdC6qzB9W-3Gcq-x4B2qnp1jfYPiml88NduSHzEtwVBEVu0GbA6mfI5YjjcG5psaPOTt-B0LmgRq3T8dP4RmKVb0c6elbNtCCrCry_nD6ivkPAme71YY6YvW3kE8bLrWlbs6bqGWtmE5chfNN1DuJ9eBFxZthFOtAijX0vN-5PKKWpEscFJnt7SwDKBISqPjsy5on09H_YD99dnQewPQ8ifvhyAfu_sO3zbZtDCiwa_GsUS1FIX2BbEUqUTfCiRjUbpOeBQWX_toM1-2XyHlKtTKbodFMcygXu5Zsx-KNJSFikpi6J6LdUfYtuAvwQOYINwIx-V-HYSY4scDuQh1HwBRNc9a63abs2BiLZ0hWXJXmSbwKEKfQpfaPH_p_jDqhnMvI3sNZuHTMRcZ82e7gOcY0oUIVO0610J9Ck6kgJOdIB_iPbd1QAlGSwMyJH5K62cY8CKCB61YWQFAFQrh815nedNo4ZrWcEpqAhFdu",
+                  "video_metadata": null,
+                  "tool_call": null,
+                  "tool_response": null,
+                  "part_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "f2ce4cf8-4491-447a-bf6c-b6a0ffb6522f"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 23,
+              "candidates_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 23
+                }
+              ],
+              "prompt_token_count": 819,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 819
+                }
+              ],
+              "thoughts_token_count": 346,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 1188,
+              "traffic_type": "ON_DEMAND"
+            },
+            "live_session_resumption_update": null,
+            "live_session_id": null,
+            "go_away": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": -6.142368482506794,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-c1082b95-dabc-47bb-aba4-9def1ef615f4",
+            "author": "root_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "f2ce4cf8-4491-447a-bf6c-b6a0ffb6522f"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null,
+              "render_ui_widgets": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "000c9bea-20dc-48dc-aaa4-5471c5f9a687",
+            "timestamp": 1778764393.4250276
+          }
+        ],
+        "last_update_time": 1778764393.4250276
+      },
+      "user_id": "user"
+    }
+  ],
+  "creation_timestamp": 1778764397.626207
+}
